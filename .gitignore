@@ -1,0 +1,22 @@
+# Data (auto-downloaded, ~11MB)
+data/
+
+# Generated outputs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual envs
+venv/
+env/
+.venv/
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
